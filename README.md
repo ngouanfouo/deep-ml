@@ -4,7 +4,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 
 **Completed:** Jax (10/10)
 
-**988** solved · 863 problems · 13 labs · 111 math · 1 intuition
+**989** solved · 863 problems · 13 labs · 111 math · 2 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -1017,6 +1017,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Fair share](https://www.deep-ml.com/intuition/fair-share) | easy | 2026-12-03 | [solution](intuition/fair-share-fair-share) |
+| [The billionaire](https://www.deep-ml.com/intuition/the-billionaire) | easy | 2026-12-03 | [solution](intuition/the-billionaire-the-billionaire) |
 
 ---
 
