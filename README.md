@@ -4,7 +4,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 
 **Completed:** Jax (10/10)
 
-**997** solved · 863 problems · 13 labs · 111 math · 10 intuition
+**998** solved · 863 problems · 13 labs · 111 math · 11 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -1024,6 +1024,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Grade calculator](https://www.deep-ml.com/intuition/grade-calculator) | easy | 2026-12-03 | [solution](intuition/grade-calculator-grade-calculator) |
 | [How spread out?](https://www.deep-ml.com/intuition/how-spread-out) | easy | 2026-12-03 | [solution](intuition/how-spread-out-how-spread-out) |
 | [How sure is the average?](https://www.deep-ml.com/intuition/how-sure) | easy | 2026-12-03 | [solution](intuition/how-sure-how-sure-is-the-average) |
+| [Odd one out](https://www.deep-ml.com/intuition/odd-one-out) | easy | 2026-12-03 | [solution](intuition/odd-one-out-odd-one-out) |
 | [The billionaire](https://www.deep-ml.com/intuition/the-billionaire) | easy | 2026-12-03 | [solution](intuition/the-billionaire-the-billionaire) |
 | [Who did better?](https://www.deep-ml.com/intuition/who-did-better) | easy | 2026-12-03 | [solution](intuition/who-did-better-who-did-better) |
 
