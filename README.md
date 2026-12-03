@@ -4,7 +4,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 
 **Completed:** Jax (10/10)
 
-**998** solved · 863 problems · 13 labs · 111 math · 11 intuition
+**999** solved · 863 problems · 13 labs · 111 math · 12 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -1026,6 +1026,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [How sure is the average?](https://www.deep-ml.com/intuition/how-sure) | easy | 2026-12-03 | [solution](intuition/how-sure-how-sure-is-the-average) |
 | [Odd one out](https://www.deep-ml.com/intuition/odd-one-out) | easy | 2026-12-03 | [solution](intuition/odd-one-out-odd-one-out) |
 | [The billionaire](https://www.deep-ml.com/intuition/the-billionaire) | easy | 2026-12-03 | [solution](intuition/the-billionaire-the-billionaire) |
+| [Two thermometers](https://www.deep-ml.com/intuition/two-thermometers) | easy | 2026-12-03 | [solution](intuition/two-thermometers-two-thermometers) |
 | [Who did better?](https://www.deep-ml.com/intuition/who-did-better) | easy | 2026-12-03 | [solution](intuition/who-did-better-who-did-better) |
 
 ---
