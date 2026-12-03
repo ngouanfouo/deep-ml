@@ -2,9 +2,9 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**Completed:** Jax (10/10) · Calculus (9/9) · Financial Engineering (9/9)
+**Completed:** Jax (10/10)
 
-**987** solved · 863 problems · 13 labs · 111 math
+**988** solved · 863 problems · 13 labs · 111 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -1011,6 +1011,12 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Spectral Graph Convolution and Chebyshev Filters](https://www.deep-ml.com/math-problems/193) | hard | 2026-10-12 | [solution](math/0193-spectral-graph-convolution-and-chebyshev-filters) |
 | [The Toy Model of Superposition: Where the Phase Change Happens](https://www.deep-ml.com/math-problems/293) | hard | 2026-10-19 | [solution](math/0293-the-toy-model-of-superposition-where-the-phase-change-happens) |
 | [XGBoost Split Gain from the Second-Order Objective](https://www.deep-ml.com/math-problems/151) | hard | 2026-09-24 | [solution](math/0151-xgboost-split-gain-from-the-second-order-objective) |
+
+## Intuition
+
+| | Difficulty | Solved | |
+| --- | --- | --- | --- |
+| [Fair share](https://www.deep-ml.com/intuition/fair-share) | easy | 2026-12-03 | [solution](intuition/fair-share-fair-share) |
 
 ---
 
